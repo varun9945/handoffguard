@@ -1,0 +1,4 @@
+09:10 Service: checkout-api. SEV1 declared during widespread payment failures.
+09:22 Traffic recovered after cache warmup. Status monitoring.
+09:25 Incident lead downgraded to SEV2. Owner: Priya.
+Next: Priya should verify payment success rate. Restart checkout workers if errors rise; obtain incident commander approval first.

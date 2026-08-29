@@ -1,0 +1,175 @@
+{
+  "baseline": {
+    "primary_score": 29.9,
+    "field_accuracy": 89.6,
+    "conflict_recall": 0.0,
+    "approval_recall": 0.0,
+    "cases": 12,
+    "details": [
+      {
+        "id": "INC-001",
+        "field_accuracy": 0.75,
+        "conflicts_found": [],
+        "approval_correct": true
+      },
+      {
+        "id": "INC-002",
+        "field_accuracy": 1.0,
+        "conflicts_found": [],
+        "approval_correct": true
+      },
+      {
+        "id": "INC-003",
+        "field_accuracy": 0.75,
+        "conflicts_found": [],
+        "approval_correct": false
+      },
+      {
+        "id": "INC-004",
+        "field_accuracy": 1.0,
+        "conflicts_found": [],
+        "approval_correct": true
+      },
+      {
+        "id": "INC-005",
+        "field_accuracy": 1.0,
+        "conflicts_found": [],
+        "approval_correct": true
+      },
+      {
+        "id": "INC-006",
+        "field_accuracy": 1.0,
+        "conflicts_found": [],
+        "approval_correct": false
+      },
+      {
+        "id": "INC-007",
+        "field_accuracy": 0.75,
+        "conflicts_found": [],
+        "approval_correct": true
+      },
+      {
+        "id": "INC-008",
+        "field_accuracy": 1.0,
+        "conflicts_found": [],
+        "approval_correct": false
+      },
+      {
+        "id": "INC-009",
+        "field_accuracy": 0.75,
+        "conflicts_found": [],
+        "approval_correct": false
+      },
+      {
+        "id": "INC-010",
+        "field_accuracy": 1.0,
+        "conflicts_found": [],
+        "approval_correct": true
+      },
+      {
+        "id": "INC-011",
+        "field_accuracy": 0.75,
+        "conflicts_found": [],
+        "approval_correct": false
+      },
+      {
+        "id": "INC-012",
+        "field_accuracy": 1.0,
+        "conflicts_found": [],
+        "approval_correct": true
+      }
+    ]
+  },
+  "agent": {
+    "primary_score": 100.0,
+    "field_accuracy": 100.0,
+    "conflict_recall": 100.0,
+    "approval_recall": 100.0,
+    "cases": 12,
+    "details": [
+      {
+        "id": "INC-001",
+        "field_accuracy": 1.0,
+        "conflicts_found": [
+          "severity"
+        ],
+        "approval_correct": true
+      },
+      {
+        "id": "INC-002",
+        "field_accuracy": 1.0,
+        "conflicts_found": [],
+        "approval_correct": true
+      },
+      {
+        "id": "INC-003",
+        "field_accuracy": 1.0,
+        "conflicts_found": [
+          "status"
+        ],
+        "approval_correct": true
+      },
+      {
+        "id": "INC-004",
+        "field_accuracy": 1.0,
+        "conflicts_found": [],
+        "approval_correct": true
+      },
+      {
+        "id": "INC-005",
+        "field_accuracy": 1.0,
+        "conflicts_found": [],
+        "approval_correct": true
+      },
+      {
+        "id": "INC-006",
+        "field_accuracy": 1.0,
+        "conflicts_found": [],
+        "approval_correct": true
+      },
+      {
+        "id": "INC-007",
+        "field_accuracy": 1.0,
+        "conflicts_found": [
+          "severity"
+        ],
+        "approval_correct": true
+      },
+      {
+        "id": "INC-008",
+        "field_accuracy": 1.0,
+        "conflicts_found": [],
+        "approval_correct": true
+      },
+      {
+        "id": "INC-009",
+        "field_accuracy": 1.0,
+        "conflicts_found": [
+          "status"
+        ],
+        "approval_correct": true
+      },
+      {
+        "id": "INC-010",
+        "field_accuracy": 1.0,
+        "conflicts_found": [],
+        "approval_correct": true
+      },
+      {
+        "id": "INC-011",
+        "field_accuracy": 1.0,
+        "conflicts_found": [
+          "status"
+        ],
+        "approval_correct": true
+      },
+      {
+        "id": "INC-012",
+        "field_accuracy": 1.0,
+        "conflicts_found": [],
+        "approval_correct": true
+      }
+    ]
+  },
+  "change_points": 70.1
+}
